@@ -1,4 +1,4 @@
-# SpringExamples
+# SpringBootExamples
 
 A multi-module Spring Boot 2.1.8.RELEASE reference repository covering core Spring Boot mechanics, web templating, REST services (Spring MVC, JAX-RS/Jersey, HATEOAS, `RestTemplate`, WebFlux), data persistence with JPA/Hibernate and reactive MongoDB, AOP, security with OAuth2 and SSL/HTTPS, remoting (RMI and Hessian), email, internationalization, and unit/integration testing.
 
