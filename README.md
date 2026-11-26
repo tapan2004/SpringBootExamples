@@ -1136,3 +1136,5 @@ The items below are direct observations from inspecting the current source files
 ## Conclusion
 
 This repository serves as a hands-on reference across 29 Spring Boot `2.1.8.RELEASE` modules spanning core configuration, embedded servers, four template engines, REST (MVC, Jersey, HATEOAS, `RestTemplate`, WebFlux), JPA/Hibernate and reactive MongoDB persistence, AOP, OAuth2, SSL/HTTPS, scheduling, email, i18n, remoting, and layered testing. Documenting both the intended patterns and the exact quirks present in the codebase makes it reliable both as a technical showcase and as a long-term revision guide.
+
+This repository hosts the projects and their source codes written for various tutorials written in [howtodoinjava.com](https://howtodoinjava.com/).
